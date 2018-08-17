@@ -13,11 +13,11 @@
 
 **(English / 영어)**
 
-## # 1. 프로젝트 소개(About My Project)
+## # 1. About My Project
 ***
 1. An entity has designed an accounting system that applies the International Financial Reporting System (IFRS) standard.
 ***
-## 2. 목표(Goal)
+## 2. Goal
 ***
 1. Improve business and increase efficiency with real-time accounting.
 2. Develop a model that enables an individual to apply the IFRS system.
