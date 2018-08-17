@@ -1,10 +1,10 @@
 **(Korean / 한국어)**
 
-## # 1. 프로젝트 소개(About My Project)
+## # 1. 프로젝트 소개
 ***
 1-1. IFRS(International Financial Reporting System) 표준 규격을 적용한 계정 시스템을 고안하였다.
 ***
-## 2. 목표(Goal)
+## 2. 목표
 ***
 1. 실시간 회계처리로 업무 향상 및 능률을 고취시킨다.
 2. 개인까지 IFRS 시스템이 적용될 수 있는 모델을 고안한다.
